@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 200 characters, one line.
 
 import os
 
-ENTRY = "I've held your crooked star, 40 ornaments and a cat since December 1st, and my water bowl is still dry: Merry Christmas, landlord."
+ENTRY = "I've held your crooked star, 40 ornaments and one climbing cat since December 1st, and my water bowl is still dry: Merry Christmas, landlord."
 LIMIT = 200
 
 
